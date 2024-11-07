@@ -4,13 +4,14 @@ The current roadmap for WebLoom describes the status of functionality and docume
 
 ## Current Functionality Status
 
-| Feature                  | Implemented | Unit Tests |
-|--------------------------|:-----------:|-----------:|
-| Core Framework           | ✔️         | ❌         |
-| HTTP Server              | ✔️         | ❌         |
-| HTTPS Server             | ❌         | ❌         |
-| Webpage Templating       | ❌         | ❌         |
-| Route Definitions        | ✔️         | ❌         |
+| Feature                   | Implemented | Unit Tests |
+|---------------------------|:-----------:|-----------:|
+| Core Framework            | ✔️         | ❌         |
+| HTTP Server               | ✔️         | ❌         |
+| HTTPS Server              | ❌         | ❌         |
+| Webpage Templating        | ❌         | ❌         |
+| Route Definitions         | ✔️         | ❌         |
+| Static data path template | ❌         | ❌         |
 
 ## Documentation Status
 
