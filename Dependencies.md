@@ -21,7 +21,7 @@ Required Environment Variable: WEBLOOM_SDP_INC
 File/libmagic utility, which can guess mime types and character sets.
 
 - Required Environment Variable (Library): WEBLOOM_LIBMAGIC_INC, WEBLOOM_LIBMAGIC_LIB
-- Required Environment Variable (Library): WEBLOOM_LIBMAGIC_INC, WEBLOOM_LIBMAGIC_LIB
+- Required Environment Variable (Library): WEBLOOM_LIBMAGIC_LIB
 
 ### Building On Windows
 
@@ -35,6 +35,8 @@ The libMagic file is stored in a different place on Windows, so you must set WEB
 
 Inja is a templating system.
 
+- Required Environment Variable (Library): WEBLOOM_INJA_INC
+
 ### Building On Windows
 
 vcpkg install inja
@@ -42,6 +44,8 @@ vcpkg install inja
 ## Nlohmann
 
 Nlohmann is a JSON format tool.
+
+- Required Environment Variable (Library): WEBLOOM_NLOHMANN_INC
 
 ### Building On Windows
 
