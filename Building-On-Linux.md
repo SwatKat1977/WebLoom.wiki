@@ -9,3 +9,5 @@ Build Steps:
 * Configure automaker and create Makefile `./configure --prefix=<install_location>` Where prefix is install location (e.g. /usr/local)
 * Perform build `make`
 * Install the libraries using `sudo make install`
+
+NOTE: There are currently issues building on Mac M1, M2 and M3 hardware, I am getting compilation errors for clang. You can try installing and build with GCC using `make CXX=g++-14`
