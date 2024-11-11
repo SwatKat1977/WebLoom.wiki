@@ -31,16 +31,6 @@ The libMagic file is stored in a different place on Windows, so you must set WEB
 
 `{vcpkg path}\packages\libmagic_x64-windows\share\libmagic\misc\magic.mgc`
 
-## Inja
-
-Inja is a templating system.
-
-- Required Environment Variable (Library): WEBLOOM_INJA_INC
-
-### Building On Windows
-
-vcpkg install inja
-
 ## Nlohmann
 
 Nlohmann is a JSON format tool.
@@ -50,3 +40,18 @@ Nlohmann is a JSON format tool.
 ### Building On Windows
 
 vcpkg install nlohmann-json
+
+### Installing on Linux (Debian)
+
+* Get JSON header - `wget https://github.com/nlohmann/json/releases/download/v3.11.2/json.hpp -O json.hpp`
+* Copy to it's final location
+
+## Inja
+
+Inja is a templating system.
+
+- Required Environment Variable (Library): WEBLOOM_INJA_INC
+
+### Installing On Windows
+
+vcpkg install inja
