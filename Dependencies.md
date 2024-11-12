@@ -17,6 +17,10 @@ GitHub Repository: https://github.com/gabime/spdlog
 
 Required Environment Variable: WEBLOOM_SDP_INC
 
+### Installing on Linux (Debian)
+
+sudo apt install libspdlog-dev
+
 ## libMagic
 File/libmagic utility, which can guess mime types and character sets.
 
@@ -37,7 +41,7 @@ Nlohmann is a JSON format tool.
 
 - Required Environment Variable (Library): WEBLOOM_NLOHMANN_INC
 
-### Building On Windows
+### Installing On Windows
 
 vcpkg install nlohmann-json
 
