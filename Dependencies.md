@@ -24,7 +24,7 @@ sudo apt install libspdlog-dev
 ## libMagic
 File/libmagic utility, which can guess mime types and character sets.
 
-- Required Environment Variable (Library): WEBLOOM_LIBMAGIC_INC, WEBLOOM_LIBMAGIC_LIB
+- Required Environment Variable (Includes): WEBLOOM_LIBMAGIC_INC
 - Required Environment Variable (Library): WEBLOOM_LIBMAGIC_LIB
 
 ### Building On Windows
@@ -39,7 +39,7 @@ The libMagic file is stored in a different place on Windows, so you must set WEB
 
 Nlohmann is a JSON format tool.
 
-- Required Environment Variable (Library): WEBLOOM_NLOHMANN_INC
+- Required Environment Variable (Includes): WEBLOOM_NLOHMANN_INC
 
 ### Installing On Windows
 
@@ -54,8 +54,16 @@ vcpkg install nlohmann-json
 
 Inja is a templating system.
 
-- Required Environment Variable (Library): WEBLOOM_INJA_INC
+- Required Environment Variable (Includes): WEBLOOM_INJA_INC
 
 ### Installing On Windows
 
 vcpkg install inja
+
+## Google Test / Google Mock (Unit tests only)
+
+- Required Environment Variable (Includes): WEBLOOM_GMOCK_INC
+
+### Installing On Windows
+
+vcpkg install gtest
